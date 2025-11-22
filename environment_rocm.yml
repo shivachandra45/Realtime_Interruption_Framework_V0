@@ -1,0 +1,23 @@
+name: thesis_env_rocm
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - torch==2.5.1+rocm6.1
+      - torchvision==0.20.1+rocm6.1
+      - torchaudio==2.5.1+rocm6.1
+      - --extra-index-url https://download.pytorch.org/whl/rocm6.1
+      - transformers
+      - sentence-transformers
+      - scikit-learn
+      - numpy
+      - pandas
+      - librosa
+      - soundfile
+      - tqdm
+      - huggingface-hub
+      - protobuf
+      - pyyaml
+      - requests

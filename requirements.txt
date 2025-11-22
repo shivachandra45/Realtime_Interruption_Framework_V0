@@ -1,0 +1,13 @@
+transformers
+sentence-transformers
+scikit-learn
+numpy
+pandas
+tqdm
+librosa
+soundfile
+huggingface-hub
+protobuf
+pyyaml
+requests
+faiss-cpu

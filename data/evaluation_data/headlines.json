@@ -1,0 +1,2402 @@
+[
+  {
+    "headline_id": 0,
+    "text": "The Sun accounts for about 99.8% of the total mass in our solar system."
+  },
+  {
+    "headline_id": 1,
+    "text": "Neural networks mimic how the human brain processes information."
+  },
+  {
+    "headline_id": 2,
+    "text": "Python was named after the British comedy group Monty Python."
+  },
+  {
+    "headline_id": 3,
+    "text": "Sweden generates nearly all of its electricity from renewable sources."
+  },
+  {
+    "headline_id": 4,
+    "text": "The first neural network concept was proposed in 1943 by McCulloch and Pitts."
+  },
+  {
+    "headline_id": 5,
+    "text": "The shortest war in history lasted only 38 minutes between Britain and Zanzibar in 1896."
+  },
+  {
+    "headline_id": 6,
+    "text": "The human brain contains roughly 86 billion neurons."
+  },
+  {
+    "headline_id": 7,
+    "text": "Machine learning models improve with data, not just algorithms."
+  },
+  {
+    "headline_id": 8,
+    "text": "Light takes about 8 minutes and 20 seconds to reach Earth from the Sun."
+  },
+  {
+    "headline_id": 9,
+    "text": "The Turing Test was designed to assess a machine’s ability to exhibit human-like intelligence."
+  },
+  {
+    "headline_id": 10,
+    "text": "Honey never spoils — archaeologists have found 3,000-year-old jars of it still perfectly edible."
+  },
+  {
+    "headline_id": 11,
+    "text": "Quantum computers use qubits that can exist in multiple states simultaneously, unlike classical bits."
+  },
+  {
+    "headline_id": 12,
+    "text": "Mount Everest grows about 4 millimeters higher every year due to tectonic activity."
+  },
+  {
+    "headline_id": 13,
+    "text": "The Great Wall of China is not a single wall but a series of fortifications built over centuries."
+  },
+  {
+    "headline_id": 14,
+    "text": "Octopuses have three hearts, blue blood, and can taste with their arms."
+  },
+  {
+    "headline_id": 15,
+    "text": "The first email was sent by Ray Tomlinson to himself in 1971."
+  },
+  {
+    "headline_id": 16,
+    "text": "Venus spins in the opposite direction to most planets in the solar system."
+  },
+  {
+    "headline_id": 17,
+    "text": "Artificial intelligence can now generate realistic human voices indistinguishable from real ones."
+  },
+  {
+    "headline_id": 18,
+    "text": "Bananas are berries, but strawberries are not."
+  },
+  {
+    "headline_id": 19,
+    "text": "In 1997, Deep Blue became the first computer to defeat a reigning world chess champion, Garry Kasparov."
+  },
+  {
+    "headline_id": 20,
+    "text": "Lightning strikes the Earth about 8 million times per day."
+  },
+  {
+    "headline_id": 21,
+    "text": "The human heart beats around 100,000 times a day, pumping about 7,500 liters of blood."
+  },
+  {
+    "headline_id": 22,
+    "text": "The Eiffel Tower can be 15 cm taller during summer due to thermal expansion of metal."
+  },
+  {
+    "headline_id": 23,
+    "text": "Blockchain technology enables secure, decentralized record-keeping without a central authority."
+  },
+  {
+    "headline_id": 24,
+    "text": "Jupiter’s Great Red Spot is a storm that has been raging for at least 350 years."
+  },
+  {
+    "headline_id": 25,
+    "text": "Caffeine is the most widely consumed psychoactive substance in the world."
+  },
+  {
+    "headline_id": 26,
+    "text": "3D printing has been used to create human organs, houses, and even rocket engines."
+  },
+  {
+    "headline_id": 27,
+    "text": "Antarctica is technically the largest desert on Earth."
+  },
+  {
+    "headline_id": 28,
+    "text": "The world’s first website, created by Tim Berners-Lee in 1991, is still online."
+  },
+  {
+    "headline_id": 29,
+    "text": "Whales communicate using complex songs that can travel hundreds of kilometers underwater."
+  },
+  {
+    "headline_id": 30,
+    "text": "Einstein’s theory of general relativity was confirmed by observing light bending around the sun in 1919."
+  },
+  {
+    "headline_id": 31,
+    "text": "India’s Chandrayaan-3 made history by landing near the Moon’s south pole in 2023."
+  },
+  {
+    "headline_id": 32,
+    "text": "Glass is actually a slow-moving liquid that flows extremely slowly over time."
+  },
+  {
+    "headline_id": 33,
+    "text": "The Internet of Things connects everyday objects like fridges and lights to the internet for automation."
+  },
+  {
+    "headline_id": 34,
+    "text": "Trees communicate with each other through underground fungal networks known as the Wood Wide Web."
+  },
+  {
+    "headline_id": 35,
+    "text": "A day on Venus is longer than a year on Venus."
+  },
+  {
+    "headline_id": 36,
+    "text": "DNA from two parents and a third donor can be used to prevent genetic diseases in babies."
+  },
+  {
+    "headline_id": 37,
+    "text": "Black holes can slow down time near their event horizons due to intense gravity."
+  },
+  {
+    "headline_id": 38,
+    "text": "The Amazon rainforest produces 20% of the world’s oxygen supply."
+  },
+  {
+    "headline_id": 39,
+    "text": "The first known computer programmer was Ada Lovelace in the 1800s."
+  },
+  {
+    "headline_id": 40,
+    "text": "The human nose can distinguish more than a trillion different scents."
+  },
+  {
+    "headline_id": 41,
+    "text": "The Pacific Ocean covers more area than all the landmasses on Earth combined."
+  },
+  {
+    "headline_id": 42,
+    "text": "Artificial neural networks inspired the design of deep learning models used today."
+  },
+  {
+    "headline_id": 43,
+    "text": "Dolphins are known to give each other unique names using signature whistles."
+  },
+  {
+    "headline_id": 44,
+    "text": "The Sahara Desert was once a lush, green landscape filled with lakes and vegetation."
+  },
+  {
+    "headline_id": 45,
+    "text": "Humans share about 60% of their DNA with bananas."
+  },
+  {
+    "headline_id": 46,
+    "text": "Bitcoin was introduced in 2009 by an unknown person or group using the name Satoshi Nakamoto."
+  },
+  {
+    "headline_id": 47,
+    "text": "NASA’s Voyager 1 is the farthest human-made object from Earth, launched in 1977."
+  },
+  {
+    "headline_id": 48,
+    "text": "An octopus can change both its color and texture to blend into surroundings within seconds."
+  },
+  {
+    "headline_id": 49,
+    "text": "The first human genome was sequenced in 2003 after more than a decade of research."
+  },
+  {
+    "headline_id": 50,
+    "text": "Japan’s high-speed Shinkansen trains can reach speeds of over 320 kilometers per hour."
+  },
+  {
+    "headline_id": 51,
+    "text": "Neurons transmit information in the brain using tiny electrical impulses called action potentials."
+  },
+  {
+    "headline_id": 52,
+    "text": "The Milky Way galaxy is on a collision course with the Andromeda galaxy, expected in 4 billion years."
+  },
+  {
+    "headline_id": 53,
+    "text": "Pluto was reclassified as a dwarf planet in 2006 by the International Astronomical Union."
+  },
+  {
+    "headline_id": 54,
+    "text": "Human fingerprints are unique, but so are those of koalas."
+  },
+  {
+    "headline_id": 55,
+    "text": "The fastest land animal, the cheetah, can accelerate from 0 to 100 km/h in just 3 seconds."
+  },
+  {
+    "headline_id": 56,
+    "text": "Solar energy reaching Earth in one hour could power the planet for a year."
+  },
+  {
+    "headline_id": 57,
+    "text": "The oldest known written language is Sumerian, dating back over 5,000 years."
+  },
+  {
+    "headline_id": 58,
+    "text": "AI models like GPT can generate coherent text by predicting the next word in a sequence."
+  },
+  {
+    "headline_id": 59,
+    "text": "Venom from certain snakes is being researched as a treatment for chronic pain and cancer."
+  },
+  {
+    "headline_id": 60,
+    "text": "AI-generated art is challenging traditional definitions of creativity and authorship."
+  },
+  {
+    "headline_id": 61,
+    "text": "Quantum entanglement allows particles to remain connected across vast distances instantly."
+  },
+  {
+    "headline_id": 62,
+    "text": "Neural radiance fields, or NeRFs, can create realistic 3D scenes from simple 2D photos."
+  },
+  {
+    "headline_id": 63,
+    "text": "Reinforcement learning enables AI agents to learn optimal actions through trial and error."
+  },
+  {
+    "headline_id": 64,
+    "text": "Self-driving cars rely on a fusion of sensors, cameras, and deep neural networks for navigation."
+  },
+  {
+    "headline_id": 65,
+    "text": "Edge computing processes data closer to its source, reducing latency and bandwidth usage."
+  },
+  {
+    "headline_id": 66,
+    "text": "Large language models are trained on billions of parameters to understand complex text patterns."
+  },
+  {
+    "headline_id": 67,
+    "text": "Augmented reality overlays digital information onto the real world using smartphones or headsets."
+  },
+  {
+    "headline_id": 68,
+    "text": "AI systems are being used to detect diseases like cancer from medical images with high accuracy."
+  },
+  {
+    "headline_id": 69,
+    "text": "Digital twins simulate physical systems in real time for optimization and predictive maintenance."
+  },
+  {
+    "headline_id": 70,
+    "text": "Natural language processing allows machines to interpret, understand, and generate human language."
+  },
+  {
+    "headline_id": 71,
+    "text": "AI bias occurs when training data reflects social or cultural prejudices, leading to unfair outcomes."
+  },
+  {
+    "headline_id": 72,
+    "text": "5G technology supports ultra-low latency and massive device connectivity for the Internet of Things."
+  },
+  {
+    "headline_id": 73,
+    "text": "Federated learning enables AI models to train across multiple devices without sharing raw data."
+  },
+  {
+    "headline_id": 74,
+    "text": "Deepfake technology can manipulate videos to replace faces or voices with realistic precision."
+  },
+  {
+    "headline_id": 75,
+    "text": "AI-powered robots are being used in warehouses for sorting, packaging, and delivery automation."
+  },
+  {
+    "headline_id": 76,
+    "text": "Neural architecture search automates the design of optimized deep learning models."
+  },
+  {
+    "headline_id": 77,
+    "text": "Blockchain-based AI marketplaces allow decentralized model sharing and monetization."
+  },
+  {
+    "headline_id": 78,
+    "text": "Synthetic data is increasingly used to train AI models when real data is limited or sensitive."
+  },
+  {
+    "headline_id": 79,
+    "text": "Generative AI is transforming industries by creating text, images, code, and even music autonomously."
+  },
+  {
+    "headline_id": 80,
+    "text": "The deepest point on Earth, the Mariana Trench, reaches nearly 11,000 meters below sea level."
+  },
+  {
+    "headline_id": 81,
+    "text": "Trees can live for thousands of years; the oldest known tree, Methuselah, is nearly 4,900 years old."
+  },
+  {
+    "headline_id": 82,
+    "text": "The first photograph ever taken was captured in 1826 by Joseph Nicéphore Niépce."
+  },
+  {
+    "headline_id": 83,
+    "text": "Saturn’s moon Titan has lakes of liquid methane and ethane on its surface."
+  },
+  {
+    "headline_id": 84,
+    "text": "Bees communicate with each other through intricate ‘waggle dances’ to indicate food sources."
+  },
+  {
+    "headline_id": 85,
+    "text": "The Great Barrier Reef is the largest living structure on Earth, visible even from space."
+  },
+  {
+    "headline_id": 86,
+    "text": "Ancient Egyptians used honey as an antibiotic to heal wounds thousands of years ago."
+  },
+  {
+    "headline_id": 87,
+    "text": "A total solar eclipse occurs somewhere on Earth roughly every 18 months."
+  },
+  {
+    "headline_id": 88,
+    "text": "Some species of jellyfish can revert to a younger stage, effectively achieving biological immortality."
+  },
+  {
+    "headline_id": 89,
+    "text": "The human stomach gets a new lining every few days to prevent digesting itself."
+  },
+  {
+    "headline_id": 90,
+    "text": "The Taj Mahal changes color depending on the time of day due to light reflection."
+  },
+  {
+    "headline_id": 91,
+    "text": "Venomous cone snails produce compounds that could inspire new painkillers."
+  },
+  {
+    "headline_id": 92,
+    "text": "Solar storms can disrupt satellite communications and even knock out power grids on Earth."
+  },
+  {
+    "headline_id": 93,
+    "text": "Music therapy has been shown to reduce stress and improve recovery in medical patients."
+  },
+  {
+    "headline_id": 94,
+    "text": "Mars has the largest volcano in the solar system — Olympus Mons — nearly three times taller than Everest."
+  },
+  {
+    "headline_id": 95,
+    "text": "Every snowflake has a unique structure, shaped by temperature and humidity during formation."
+  },
+  {
+    "headline_id": 96,
+    "text": "Sharks existed on Earth before trees did, dating back over 400 million years."
+  },
+  {
+    "headline_id": 97,
+    "text": "Ancient Roman concrete has proven more durable than most modern concrete formulations."
+  },
+  {
+    "headline_id": 98,
+    "text": "The first antibiotic, penicillin, was discovered accidentally by Alexander Fleming in 1928."
+  },
+  {
+    "headline_id": 99,
+    "text": "Rainbows are actually full circles, but the ground usually blocks the lower half from view."
+  },
+  {
+    "headline_id": 100,
+    "text": "The city of Rome was founded in 753 BCE, according to Roman mythology."
+  },
+  {
+    "headline_id": 101,
+    "text": "The Great Pyramid of Giza was the tallest man-made structure for nearly 3,800 years."
+  },
+  {
+    "headline_id": 102,
+    "text": "The Silk Road connected China and the Mediterranean, facilitating trade for over 1,500 years."
+  },
+  {
+    "headline_id": 103,
+    "text": "Alexander the Great created one of the largest empires in ancient history before age 33."
+  },
+  {
+    "headline_id": 104,
+    "text": "The ancient city of Petra in Jordan was carved entirely into rose-red sandstone cliffs."
+  },
+  {
+    "headline_id": 105,
+    "text": "Machu Picchu, built by the Inca Empire, was rediscovered by explorer Hiram Bingham in 1911."
+  },
+  {
+    "headline_id": 106,
+    "text": "The first Olympic Games were held in Olympia, Greece, in 776 BCE."
+  },
+  {
+    "headline_id": 107,
+    "text": "The Berlin Wall, which divided East and West Germany, fell in 1989."
+  },
+  {
+    "headline_id": 108,
+    "text": "The ancient library of Alexandria was one of the greatest centers of knowledge in antiquity."
+  },
+  {
+    "headline_id": 109,
+    "text": "Mount Kilimanjaro in Tanzania is the highest free-standing mountain in the world."
+  },
+  {
+    "headline_id": 110,
+    "text": "The Roman Empire reached its greatest extent under Emperor Trajan in 117 CE."
+  },
+  {
+    "headline_id": 111,
+    "text": "The Taj Mahal was commissioned by Mughal Emperor Shah Jahan in memory of his wife Mumtaz Mahal."
+  },
+  {
+    "headline_id": 112,
+    "text": "The Amazon River carries more water than any other river on Earth."
+  },
+  {
+    "headline_id": 113,
+    "text": "The ancient Mayans developed one of the most accurate calendar systems of their time."
+  },
+  {
+    "headline_id": 114,
+    "text": "Mount Vesuvius destroyed the Roman city of Pompeii in 79 CE."
+  },
+  {
+    "headline_id": 115,
+    "text": "The Great Fire of London in 1666 destroyed most of the medieval city but led to modern urban reforms."
+  },
+  {
+    "headline_id": 116,
+    "text": "The Indus Valley Civilization was one of the world’s earliest urban cultures, flourishing around 2500 BCE."
+  },
+  {
+    "headline_id": 117,
+    "text": "The Trans-Siberian Railway spans over 9,000 kilometers across Russia from Moscow to Vladivostok."
+  },
+  {
+    "headline_id": 118,
+    "text": "The Colosseum in Rome could hold up to 80,000 spectators during ancient gladiatorial contests."
+  },
+  {
+    "headline_id": 119,
+    "text": "The ancient Egyptians built the pyramids as monumental tombs for their pharaohs."
+  },
+  {
+    "headline_id": 120,
+    "text": "The Sumerians of Mesopotamia invented the earliest known writing system, cuneiform, around 3200 BCE."
+  },
+  {
+    "headline_id": 121,
+    "text": "Stonehenge in England was built over 4,000 years ago and remains one of the world’s great mysteries."
+  },
+  {
+    "headline_id": 122,
+    "text": "The ancient city of Mohenjo-Daro featured advanced drainage and urban planning systems."
+  },
+  {
+    "headline_id": 123,
+    "text": "The Rosetta Stone, discovered in 1799, helped scholars decipher Egyptian hieroglyphs."
+  },
+  {
+    "headline_id": 124,
+    "text": "The Minoan civilization on Crete flourished between 2600 and 1100 BCE, predating classical Greece."
+  },
+  {
+    "headline_id": 125,
+    "text": "The Olmecs of Mesoamerica are known for their colossal stone heads carved over 3,000 years ago."
+  },
+  {
+    "headline_id": 126,
+    "text": "The Terracotta Army in China was built to guard Emperor Qin Shi Huang in the afterlife."
+  },
+  {
+    "headline_id": 127,
+    "text": "The city of Babylon, home to the Hanging Gardens, was one of the most influential centers of Mesopotamia."
+  },
+  {
+    "headline_id": 128,
+    "text": "Archaeologists discovered the ruins of Troy in the 19th century, confirming the city described in Homer’s epics."
+  },
+  {
+    "headline_id": 129,
+    "text": "The ancient Nabataeans engineered complex water systems to survive in the desert city of Petra."
+  },
+  {
+    "headline_id": 130,
+    "text": "Göbekli Tepe in Turkey is considered the world’s oldest known temple, built around 9600 BCE."
+  },
+  {
+    "headline_id": 131,
+    "text": "Ancient Egyptians used papyrus as one of the first forms of paper for writing and record-keeping."
+  },
+  {
+    "headline_id": 132,
+    "text": "The Hittite Empire, centered in modern-day Turkey, was one of the first to use iron weapons extensively."
+  },
+  {
+    "headline_id": 133,
+    "text": "The ancient city of Carthage in North Africa was Rome’s main rival during the Punic Wars."
+  },
+  {
+    "headline_id": 134,
+    "text": "The Nazca Lines in Peru are massive geoglyphs that can only be fully seen from the air."
+  },
+  {
+    "headline_id": 135,
+    "text": "Easter Island’s famous Moai statues were carved by the Rapa Nui people around 800 years ago."
+  },
+  {
+    "headline_id": 136,
+    "text": "The Assyrian Empire developed one of the earliest known libraries in Nineveh, containing thousands of clay tablets."
+  },
+  {
+    "headline_id": 137,
+    "text": "The Mayan pyramids were aligned with celestial events to mark agricultural and religious cycles."
+  },
+  {
+    "headline_id": 138,
+    "text": "Archaeological evidence shows that the first known city, Uruk, had a population exceeding 50,000 people."
+  },
+  {
+    "headline_id": 139,
+    "text": "The ancient Persians built underground aqueducts called qanats to transport water across arid lands."
+  },
+  {
+    "headline_id": 140,
+    "text": "The Byzantine Empire preserved much of Greek and Roman knowledge after the fall of Rome."
+  },
+  {
+    "headline_id": 141,
+    "text": "The Vikings, originating from Scandinavia, explored and settled parts of Europe between the 8th and 11th centuries."
+  },
+  {
+    "headline_id": 142,
+    "text": "The Magna Carta of 1215 limited the powers of the English monarchy and laid the foundation for modern democracy."
+  },
+  {
+    "headline_id": 143,
+    "text": "The Black Death in the 14th century killed an estimated one-third of Europe’s population."
+  },
+  {
+    "headline_id": 144,
+    "text": "The Crusades were a series of religious wars between Christians and Muslims during the medieval period."
+  },
+  {
+    "headline_id": 145,
+    "text": "The Mongol Empire, founded by Genghis Khan, became the largest contiguous empire in world history."
+  },
+  {
+    "headline_id": 146,
+    "text": "Joan of Arc led French forces to victory during the Hundred Years’ War before being executed in 1431."
+  },
+  {
+    "headline_id": 147,
+    "text": "The invention of the printing press by Johannes Gutenberg in the 15th century revolutionized communication."
+  },
+  {
+    "headline_id": 148,
+    "text": "The Renaissance began in Italy in the 14th century and marked a revival of art, science, and humanism."
+  },
+  {
+    "headline_id": 149,
+    "text": "Leonardo da Vinci was both an artist and an engineer, designing flying machines and studying human anatomy."
+  },
+  {
+    "headline_id": 150,
+    "text": "Christopher Columbus’s 1492 voyage opened the Americas to European exploration and colonization."
+  },
+  {
+    "headline_id": 151,
+    "text": "The Ottoman Empire captured Constantinople in 1453, marking the end of the Byzantine Empire."
+  },
+  {
+    "headline_id": 152,
+    "text": "Martin Luther’s Ninety-Five Theses in 1517 sparked the Protestant Reformation across Europe."
+  },
+  {
+    "headline_id": 153,
+    "text": "Galileo Galilei was tried by the Inquisition for supporting the idea that Earth orbits the Sun."
+  },
+  {
+    "headline_id": 154,
+    "text": "The Mughal Empire in India reached its cultural and architectural peak under Emperor Akbar in the 16th century."
+  },
+  {
+    "headline_id": 155,
+    "text": "The Spanish Armada was defeated by the English navy in 1588, signaling England’s rise as a sea power."
+  },
+  {
+    "headline_id": 156,
+    "text": "William Shakespeare wrote some of the world’s most famous plays during the Elizabethan era."
+  },
+  {
+    "headline_id": 157,
+    "text": "The Thirty Years’ War devastated much of Europe between 1618 and 1648."
+  },
+  {
+    "headline_id": 158,
+    "text": "Isaac Newton’s 1687 work 'Principia Mathematica' laid the foundation for classical physics."
+  },
+  {
+    "headline_id": 159,
+    "text": "The Salem witch trials of 1692 reflected fear, superstition, and religious tension in colonial America."
+  },
+  {
+    "headline_id": 160,
+    "text": "Water can exist in all three states—solid, liquid, and gas—simultaneously at the triple point."
+  },
+  {
+    "headline_id": 161,
+    "text": "The fingerprints of koalas are so similar to humans that they can confuse forensic experts."
+  },
+  {
+    "headline_id": 162,
+    "text": "A group of flamingos is called a 'flamboyance'."
+  },
+  {
+    "headline_id": 163,
+    "text": "Avocados are technically fruits and belong to the berry family."
+  },
+  {
+    "headline_id": 164,
+    "text": "The shortest commercial flight in the world lasts just 90 seconds between two Scottish islands."
+  },
+  {
+    "headline_id": 165,
+    "text": "Your stomach produces a new layer of mucus every few days to avoid digesting itself."
+  },
+  {
+    "headline_id": 166,
+    "text": "There are more stars in the universe than grains of sand on all the beaches on Earth."
+  },
+  {
+    "headline_id": 167,
+    "text": "Butterflies taste with their feet to sense if a plant is suitable for laying eggs."
+  },
+  {
+    "headline_id": 168,
+    "text": "Bananas glow blue under ultraviolet light due to their unique chemical makeup."
+  },
+  {
+    "headline_id": 169,
+    "text": "Elephants are the only animals that cannot jump."
+  },
+  {
+    "headline_id": 170,
+    "text": "The average person walks the equivalent of five times around the Earth in their lifetime."
+  },
+  {
+    "headline_id": 171,
+    "text": "An adult human body contains about 37 trillion cells."
+  },
+  {
+    "headline_id": 172,
+    "text": "Octopuses have nine brains—one central brain and one mini-brain in each arm."
+  },
+  {
+    "headline_id": 173,
+    "text": "Hot water can freeze faster than cold water, a phenomenon known as the Mpemba effect."
+  },
+  {
+    "headline_id": 174,
+    "text": "Apples float in water because 25% of their volume is air."
+  },
+  {
+    "headline_id": 175,
+    "text": "Sloths can hold their breath longer than dolphins—up to 40 minutes underwater."
+  },
+  {
+    "headline_id": 176,
+    "text": "The tongue is the only muscle in the human body attached at just one end."
+  },
+  {
+    "headline_id": 177,
+    "text": "Venus is the hottest planet in the solar system, even hotter than Mercury."
+  },
+  {
+    "headline_id": 178,
+    "text": "Peanuts are not true nuts—they are legumes, like beans and lentils."
+  },
+  {
+    "headline_id": 179,
+    "text": "Some metals, like gallium, can melt in your hand because of their low melting points."
+  },
+  {
+    "headline_id": 180,
+    "text": "The human brain generates enough electricity to power a small light bulb."
+  },
+  {
+    "headline_id": 181,
+    "text": "About 70% of the human body is made up of water."
+  },
+  {
+    "headline_id": 182,
+    "text": "Human bones are about five times stronger than steel of the same density."
+  },
+  {
+    "headline_id": 183,
+    "text": "Your brain processes information at speeds up to 120 meters per second."
+  },
+  {
+    "headline_id": 184,
+    "text": "People tend to remember emotionally charged events more vividly than neutral ones."
+  },
+  {
+    "headline_id": 185,
+    "text": "Smiling can actually trick your brain into feeling happier, even if you’re not."
+  },
+  {
+    "headline_id": 186,
+    "text": "The average human blinks about 15 to 20 times per minute."
+  },
+  {
+    "headline_id": 187,
+    "text": "When you recall a memory, your brain rewrites it slightly each time."
+  },
+  {
+    "headline_id": 188,
+    "text": "The liver is the only organ in the human body capable of regenerating itself."
+  },
+  {
+    "headline_id": 189,
+    "text": "Your sense of smell is closely linked to memory, which is why scents can trigger nostalgia."
+  },
+  {
+    "headline_id": 190,
+    "text": "Humans share about 98.8% of their DNA with chimpanzees."
+  },
+  {
+    "headline_id": 191,
+    "text": "Dreams can last anywhere from a few seconds to over half an hour."
+  },
+  {
+    "headline_id": 192,
+    "text": "Yawning helps cool the brain and regulate its temperature."
+  },
+  {
+    "headline_id": 193,
+    "text": "The left side of your brain controls the right side of your body, and vice versa."
+  },
+  {
+    "headline_id": 194,
+    "text": "Your gut produces about 90% of the body’s serotonin, affecting mood and emotion."
+  },
+  {
+    "headline_id": 195,
+    "text": "Human eyes can distinguish around 10 million different colors."
+  },
+  {
+    "headline_id": 196,
+    "text": "Psychologists say it takes about 21 days to form a new habit."
+  },
+  {
+    "headline_id": 197,
+    "text": "Body language makes up more than half of human communication."
+  },
+  {
+    "headline_id": 198,
+    "text": "The average person has around 60,000 thoughts per day, most of them repetitive."
+  },
+  {
+    "headline_id": 199,
+    "text": "Laughter releases endorphins, the brain’s natural feel-good chemicals."
+  },
+  {
+    "headline_id": 200,
+    "text": "The human heart pumps about 7,500 liters of blood every single day."
+  },
+  {
+    "headline_id": 201,
+    "text": "Regular exercise increases brain-derived neurotrophic factor, improving memory and mood."
+  },
+  {
+    "headline_id": 202,
+    "text": "The placebo effect shows that the mind alone can influence physical health outcomes."
+  },
+  {
+    "headline_id": 203,
+    "text": "The human skeleton renews itself roughly every 10 years through bone remodeling."
+  },
+  {
+    "headline_id": 204,
+    "text": "Sleep deprivation can impair cognitive function as much as alcohol intoxication."
+  },
+  {
+    "headline_id": 205,
+    "text": "White blood cells are the body’s first line of defense against infection."
+  },
+  {
+    "headline_id": 206,
+    "text": "The appendix may play a role in maintaining healthy gut bacteria."
+  },
+  {
+    "headline_id": 207,
+    "text": "The human eye can heal a minor corneal scratch in about 48 hours."
+  },
+  {
+    "headline_id": 208,
+    "text": "Listening to music can lower blood pressure and reduce stress hormones."
+  },
+  {
+    "headline_id": 209,
+    "text": "Vaccines work by training the immune system to recognize and fight specific pathogens."
+  },
+  {
+    "headline_id": 210,
+    "text": "Your skin is the largest organ of the body, covering about 2 square meters on average."
+  },
+  {
+    "headline_id": 211,
+    "text": "Chronic stress can weaken the immune system and increase the risk of heart disease."
+  },
+  {
+    "headline_id": 212,
+    "text": "The liver performs over 500 essential functions, including detoxification and metabolism."
+  },
+  {
+    "headline_id": 213,
+    "text": "Drinking enough water helps regulate body temperature and maintain energy levels."
+  },
+  {
+    "headline_id": 214,
+    "text": "The average adult takes around 20,000 breaths every day."
+  },
+  {
+    "headline_id": 215,
+    "text": "Vitamin D is essential for calcium absorption and bone health."
+  },
+  {
+    "headline_id": 216,
+    "text": "Blood makes up about 8% of a person’s total body weight."
+  },
+  {
+    "headline_id": 217,
+    "text": "Your brain uses about 20% of the oxygen and calories your body consumes daily."
+  },
+  {
+    "headline_id": 218,
+    "text": "Human nails and hair continue to grow after death due to skin dehydration and retraction."
+  },
+  {
+    "headline_id": 219,
+    "text": "The earliest known surgical procedure, trepanation, involved drilling holes into the skull."
+  },
+  {
+    "headline_id": 220,
+    "text": "CRISPR technology allows scientists to edit genes with unprecedented precision."
+  },
+  {
+    "headline_id": 221,
+    "text": "The human microbiome contains more bacterial cells than human cells."
+  },
+  {
+    "headline_id": 222,
+    "text": "Meditation can reduce anxiety, lower blood pressure, and improve focus."
+  },
+  {
+    "headline_id": 223,
+    "text": "Blue light from screens can disrupt sleep by suppressing melatonin production."
+  },
+  {
+    "headline_id": 224,
+    "text": "Plant-based diets have been linked to lower risks of heart disease and diabetes."
+  },
+  {
+    "headline_id": 225,
+    "text": "3D bioprinting is being used to create artificial tissues and organs for transplantation."
+  },
+  {
+    "headline_id": 226,
+    "text": "A lack of sleep for just one night can reduce immune function by up to 70%."
+  },
+  {
+    "headline_id": 227,
+    "text": "Laughter therapy has been shown to improve immune response and reduce pain."
+  },
+  {
+    "headline_id": 228,
+    "text": "Antibiotic resistance is one of the biggest public health challenges of the 21st century."
+  },
+  {
+    "headline_id": 229,
+    "text": "Probiotics are live microorganisms that help maintain a healthy gut balance."
+  },
+  {
+    "headline_id": 230,
+    "text": "Heart disease remains the leading cause of death globally, accounting for 1 in 5 deaths."
+  },
+  {
+    "headline_id": 231,
+    "text": "Dark chocolate contains antioxidants that can improve cardiovascular health in moderation."
+  },
+  {
+    "headline_id": 232,
+    "text": "Artificial intelligence is being used to detect early signs of cancer from medical scans."
+  },
+  {
+    "headline_id": 233,
+    "text": "Intermittent fasting may enhance metabolism and promote cellular repair processes."
+  },
+  {
+    "headline_id": 234,
+    "text": "The discovery of insulin in 1921 revolutionized diabetes treatment worldwide."
+  },
+  {
+    "headline_id": 235,
+    "text": "Dehydration of just 2% can impair cognitive function and mood significantly."
+  },
+  {
+    "headline_id": 236,
+    "text": "Virtual reality is being used in physical therapy to help patients recover motor skills."
+  },
+  {
+    "headline_id": 237,
+    "text": "Omega-3 fatty acids support brain health and reduce inflammation in the body."
+  },
+  {
+    "headline_id": 238,
+    "text": "Stem cell therapy holds promise for regenerating damaged tissues and organs."
+  },
+  {
+    "headline_id": 239,
+    "text": "Drinking green tea regularly has been linked to improved metabolism and heart health."
+  },
+  {
+    "headline_id": 240,
+    "text": "Smart homes use IoT devices to automate lighting, security, and temperature control."
+  },
+  {
+    "headline_id": 241,
+    "text": "Electric vehicles produce zero tailpipe emissions, helping reduce urban air pollution."
+  },
+  {
+    "headline_id": 242,
+    "text": "Wearable fitness trackers monitor heart rate, sleep, and daily activity in real time."
+  },
+  {
+    "headline_id": 243,
+    "text": "Voice assistants use natural language processing to interpret and respond to spoken commands."
+  },
+  {
+    "headline_id": 244,
+    "text": "Blockchain technology is being adopted beyond cryptocurrency for secure record management."
+  },
+  {
+    "headline_id": 245,
+    "text": "Augmented reality apps help visualize furniture placement before buying it online."
+  },
+  {
+    "headline_id": 246,
+    "text": "5G networks enable faster data transfer and power innovations like smart cities and telemedicine."
+  },
+  {
+    "headline_id": 247,
+    "text": "AI-powered language translation tools are bridging communication gaps across the world."
+  },
+  {
+    "headline_id": 248,
+    "text": "Self-driving vehicles use sensors and AI to detect obstacles and navigate traffic autonomously."
+  },
+  {
+    "headline_id": 249,
+    "text": "3D printing allows rapid prototyping and custom manufacturing in industries from fashion to aerospace."
+  },
+  {
+    "headline_id": 250,
+    "text": "Drone technology is transforming delivery services, agriculture, and aerial photography."
+  },
+  {
+    "headline_id": 251,
+    "text": "Virtual assistants can schedule meetings, send emails, and manage reminders hands-free."
+  },
+  {
+    "headline_id": 252,
+    "text": "Facial recognition technology is now used for phone security, border control, and digital payments."
+  },
+  {
+    "headline_id": 253,
+    "text": "Smartwatches can detect irregular heartbeats and notify users of potential health risks."
+  },
+  {
+    "headline_id": 254,
+    "text": "Cloud computing allows people to store and access data from anywhere in the world."
+  },
+  {
+    "headline_id": 255,
+    "text": "Nanotechnology is used in cosmetics, medicine, and textiles to enhance performance and durability."
+  },
+  {
+    "headline_id": 256,
+    "text": "Biometric authentication, like fingerprints and facial scans, has replaced traditional passwords in many devices."
+  },
+  {
+    "headline_id": 257,
+    "text": "Electric scooters and bikes offer eco-friendly urban transportation alternatives."
+  },
+  {
+    "headline_id": 258,
+    "text": "Smart glasses integrate augmented reality overlays into the wearer’s field of view."
+  },
+  {
+    "headline_id": 259,
+    "text": "Renewable energy tech is increasingly powering homes with solar panels and battery storage systems."
+  },
+  {
+    "headline_id": 260,
+    "text": "Deforestation contributes to nearly 10% of global greenhouse gas emissions each year."
+  },
+  {
+    "headline_id": 261,
+    "text": "Coral reefs support about 25% of all marine life despite covering less than 1% of the ocean floor."
+  },
+  {
+    "headline_id": 262,
+    "text": "The polar ice caps are melting at a rate of about 150 billion tons per year due to global warming."
+  },
+  {
+    "headline_id": 263,
+    "text": "Bees play a vital role in pollinating around 75% of the world’s food crops."
+  },
+  {
+    "headline_id": 264,
+    "text": "The Amazon rainforest produces roughly 20% of Earth’s oxygen and absorbs massive amounts of carbon dioxide."
+  },
+  {
+    "headline_id": 265,
+    "text": "Recycling one aluminum can saves enough energy to power a TV for three hours."
+  },
+  {
+    "headline_id": 266,
+    "text": "Sea turtles often mistake plastic bags for jellyfish, leading to fatal consequences."
+  },
+  {
+    "headline_id": 267,
+    "text": "The Earth’s average temperature has risen by about 1.2°C since the late 19th century."
+  },
+  {
+    "headline_id": 268,
+    "text": "Mangrove forests protect coastlines from erosion and serve as nurseries for marine species."
+  },
+  {
+    "headline_id": 269,
+    "text": "Polar bears rely on sea ice to hunt seals, making them vulnerable to climate change."
+  },
+  {
+    "headline_id": 270,
+    "text": "The Great Pacific Garbage Patch is estimated to contain over 1.8 trillion pieces of plastic."
+  },
+  {
+    "headline_id": 271,
+    "text": "Wind and solar power are the fastest-growing sources of renewable energy worldwide."
+  },
+  {
+    "headline_id": 272,
+    "text": "Over 8 million tons of plastic enter the world’s oceans every year."
+  },
+  {
+    "headline_id": 273,
+    "text": "Rainforests once covered 14% of Earth’s land area but now occupy less than half that."
+  },
+  {
+    "headline_id": 274,
+    "text": "Elephants are key ecosystem engineers, helping spread seeds and shape forests."
+  },
+  {
+    "headline_id": 275,
+    "text": "The ozone layer is slowly recovering thanks to the global ban on CFCs in the 1987 Montreal Protocol."
+  },
+  {
+    "headline_id": 276,
+    "text": "Rising sea levels threaten to displace millions of people living in coastal regions by 2100."
+  },
+  {
+    "headline_id": 277,
+    "text": "Whales help regulate the carbon cycle by storing carbon in their massive bodies."
+  },
+  {
+    "headline_id": 278,
+    "text": "Urban green spaces help reduce air pollution and improve mental well-being."
+  },
+  {
+    "headline_id": 279,
+    "text": "Climate change is increasing the frequency and intensity of wildfires across the globe."
+  },
+  {
+    "headline_id": 280,
+    "text": "Vertical farming allows crops to grow indoors using stacked layers and minimal water."
+  },
+  {
+    "headline_id": 281,
+    "text": "Some species of frogs can freeze solid during winter and thaw back to life in spring."
+  },
+  {
+    "headline_id": 282,
+    "text": "Electric aircraft are being developed to make short-distance flights more sustainable."
+  },
+  {
+    "headline_id": 283,
+    "text": "Penguins have an oil-secreting gland that waterproofs their feathers and keeps them warm."
+  },
+  {
+    "headline_id": 284,
+    "text": "Recycling glass saves about 30% of the energy needed to make new glass products."
+  },
+  {
+    "headline_id": 285,
+    "text": "Honeybees can recognize human faces and remember them for days."
+  },
+  {
+    "headline_id": 286,
+    "text": "Solar-powered desalination plants can turn seawater into fresh drinking water sustainably."
+  },
+  {
+    "headline_id": 287,
+    "text": "The axolotl, a rare Mexican salamander, can regrow its limbs, heart, and even parts of its brain."
+  },
+  {
+    "headline_id": 288,
+    "text": "Sustainable packaging made from seaweed is emerging as an alternative to plastic."
+  },
+  {
+    "headline_id": 289,
+    "text": "Bamboo grows faster than any other plant on Earth, sometimes up to a meter per day."
+  },
+  {
+    "headline_id": 290,
+    "text": "Dolphins use unique signature whistles to identify and call each other by name."
+  },
+  {
+    "headline_id": 291,
+    "text": "Smart grids use AI to optimize electricity distribution and reduce energy waste."
+  },
+  {
+    "headline_id": 292,
+    "text": "Bats are the only mammals capable of true flight and play a vital role in pollination."
+  },
+  {
+    "headline_id": 293,
+    "text": "Biofuel made from algae can produce up to 30 times more energy per acre than traditional crops."
+  },
+  {
+    "headline_id": 294,
+    "text": "Sea otters use rocks as tools to crack open shellfish, one of the few animals known to use tools."
+  },
+  {
+    "headline_id": 295,
+    "text": "Reforestation drones can plant thousands of trees per day to restore degraded land."
+  },
+  {
+    "headline_id": 296,
+    "text": "The Arctic fox’s fur changes color with the seasons—white in winter, brown in summer."
+  },
+  {
+    "headline_id": 297,
+    "text": "Hydrogen fuel cells generate electricity using only hydrogen and oxygen, emitting only water vapor."
+  },
+  {
+    "headline_id": 298,
+    "text": "Fireflies produce light through a chemical reaction called bioluminescence without generating heat."
+  },
+  {
+    "headline_id": 299,
+    "text": "Composting organic waste reduces landfill use and returns nutrients back to the soil."
+  },
+  {
+    "headline_id": 300,
+    "text": "A day on Mercury lasts longer than its year because of its slow rotation and fast orbit."
+  },
+  {
+    "headline_id": 301,
+    "text": "Neutron stars are so dense that a teaspoon of their material would weigh billions of tons."
+  },
+  {
+    "headline_id": 302,
+    "text": "Jupiter’s moon Europa may have an ocean beneath its icy surface that could harbor life."
+  },
+  {
+    "headline_id": 303,
+    "text": "The Milky Way galaxy is estimated to contain over 100 billion planets."
+  },
+  {
+    "headline_id": 304,
+    "text": "Black holes warp space and time so severely that not even light can escape their gravity."
+  },
+  {
+    "headline_id": 305,
+    "text": "The Sun makes up more than 99% of the mass of our entire solar system."
+  },
+  {
+    "headline_id": 306,
+    "text": "Saturn’s rings are mostly made of ice particles ranging from tiny grains to large boulders."
+  },
+  {
+    "headline_id": 307,
+    "text": "A light-year is the distance light travels in one year—about 9.46 trillion kilometers."
+  },
+  {
+    "headline_id": 308,
+    "text": "Mars has the largest canyon in the solar system, Valles Marineris, stretching over 4,000 kilometers."
+  },
+  {
+    "headline_id": 309,
+    "text": "The observable universe is estimated to be 93 billion light-years across."
+  },
+  {
+    "headline_id": 310,
+    "text": "Astronauts grow about two inches taller in space due to spinal decompression in zero gravity."
+  },
+  {
+    "headline_id": 311,
+    "text": "Venus rotates in the opposite direction of most planets in our solar system."
+  },
+  {
+    "headline_id": 312,
+    "text": "A supernova can outshine an entire galaxy for a brief period when a massive star explodes."
+  },
+  {
+    "headline_id": 313,
+    "text": "Dark matter makes up about 27% of the universe, yet it cannot be directly observed."
+  },
+  {
+    "headline_id": 314,
+    "text": "The International Space Station travels around Earth about every 90 minutes."
+  },
+  {
+    "headline_id": 315,
+    "text": "Comets are made of ice, rock, and dust, leaving bright tails when they approach the Sun."
+  },
+  {
+    "headline_id": 316,
+    "text": "The Andromeda Galaxy is on a collision course with the Milky Way, expected in about 4 billion years."
+  },
+  {
+    "headline_id": 317,
+    "text": "Neptune’s winds are the fastest in the solar system, reaching speeds of over 2,000 km/h."
+  },
+  {
+    "headline_id": 318,
+    "text": "The Big Bang occurred about 13.8 billion years ago, marking the beginning of our universe."
+  },
+  {
+    "headline_id": 319,
+    "text": "Black holes can merge, releasing massive bursts of gravitational waves detectable from Earth."
+  },
+  {
+    "headline_id": 320,
+    "text": "The Berlin Wall fell in 1989, leading to German reunification the following year."
+  },
+  {
+    "headline_id": 321,
+    "text": "The Soviet Union dissolved in 1991, ending the Cold War era."
+  },
+  {
+    "headline_id": 322,
+    "text": "South Africa held its first multiracial elections in 1994, electing Nelson Mandela president."
+  },
+  {
+    "headline_id": 323,
+    "text": "The Rwandan genocide in 1994 resulted in the deaths of hundreds of thousands in 100 days."
+  },
+  {
+    "headline_id": 324,
+    "text": "Hong Kong was handed over from Britain to China in 1997 under the 'one country, two systems' framework."
+  },
+  {
+    "headline_id": 325,
+    "text": "The euro was introduced as physical cash in 2002 after debuting as a common currency unit in 1999."
+  },
+  {
+    "headline_id": 326,
+    "text": "The 2004 Indian Ocean earthquake and tsunami killed over 200,000 people across multiple countries."
+  },
+  {
+    "headline_id": 327,
+    "text": "The 9/11 attacks in 2001 reshaped global security and U.S. foreign policy."
+  },
+  {
+    "headline_id": 328,
+    "text": "The 2008 global financial crisis triggered recessions and reforms across world markets."
+  },
+  {
+    "headline_id": 329,
+    "text": "The Arab Spring uprisings began in 2010–2011, transforming politics across the Middle East and North Africa."
+  },
+  {
+    "headline_id": 330,
+    "text": "A massive earthquake and tsunami struck Japan in 2011, causing the Fukushima nuclear disaster."
+  },
+  {
+    "headline_id": 331,
+    "text": "The Paris Agreement on climate change was adopted in 2015 to limit global warming."
+  },
+  {
+    "headline_id": 332,
+    "text": "The United Kingdom voted to leave the European Union in 2016 and formally exited in 2020."
+  },
+  {
+    "headline_id": 333,
+    "text": "The World Health Organization declared COVID-19 a pandemic in March 2020."
+  },
+  {
+    "headline_id": 334,
+    "text": "The Human Genome Project was declared complete in 2003, mapping nearly all human genes."
+  },
+  {
+    "headline_id": 335,
+    "text": "Smallpox was declared eradicated in 1980, the first disease eliminated by vaccination."
+  },
+  {
+    "headline_id": 336,
+    "text": "The Chernobyl nuclear disaster in 1986 released vast radioactive material across Europe."
+  },
+  {
+    "headline_id": 337,
+    "text": "India and Pakistan conducted nuclear tests in 1998, declaring themselves nuclear powers."
+  },
+  {
+    "headline_id": 338,
+    "text": "Russia launched a full-scale invasion of Ukraine in 2022, triggering major global sanctions and aid efforts."
+  },
+  {
+    "headline_id": 339,
+    "text": "Apollo 11 achieved the first crewed Moon landing in 1969, a milestone in space exploration."
+  },
+  {
+    "headline_id": 340,
+    "text": "World War I began in 1914 after the assassination of Archduke Franz Ferdinand."
+  },
+  {
+    "headline_id": 341,
+    "text": "The League of Nations was founded in 1920 to promote peace after World War I."
+  },
+  {
+    "headline_id": 342,
+    "text": "World War II ended in 1945 with the surrender of Germany and Japan."
+  },
+  {
+    "headline_id": 343,
+    "text": "The United Nations was established in 1945 to prevent future global conflicts."
+  },
+  {
+    "headline_id": 344,
+    "text": "The Marshall Plan helped rebuild Western Europe after World War II."
+  },
+  {
+    "headline_id": 345,
+    "text": "The Korean War began in 1950, dividing the peninsula into North and South Korea."
+  },
+  {
+    "headline_id": 346,
+    "text": "The Cuban Missile Crisis in 1962 brought the world to the brink of nuclear war."
+  },
+  {
+    "headline_id": 347,
+    "text": "The Vietnam War ended in 1975 with the fall of Saigon."
+  },
+  {
+    "headline_id": 348,
+    "text": "The Iranian Revolution of 1979 overthrew the Shah and established an Islamic Republic."
+  },
+  {
+    "headline_id": 349,
+    "text": "The end of apartheid in South Africa in 1994 marked a new era of democracy and reconciliation."
+  },
+  {
+    "headline_id": 350,
+    "text": "The Eurozone debt crisis began in 2009, affecting several European economies."
+  },
+  {
+    "headline_id": 351,
+    "text": "The Syrian civil war, beginning in 2011, caused one of the largest refugee crises in modern history."
+  },
+  {
+    "headline_id": 352,
+    "text": "The United States withdrew from the Paris Agreement in 2017 and rejoined in 2021."
+  },
+  {
+    "headline_id": 353,
+    "text": "The Taliban regained control of Afghanistan in 2021 after the withdrawal of U.S. forces."
+  },
+  {
+    "headline_id": 354,
+    "text": "The United Kingdom and Argentina fought the Falklands War in 1982 over disputed islands."
+  },
+  {
+    "headline_id": 355,
+    "text": "The Indian independence movement led by Mahatma Gandhi resulted in freedom from British rule in 1947."
+  },
+  {
+    "headline_id": 356,
+    "text": "China joined the World Trade Organization in 2001, reshaping global trade dynamics."
+  },
+  {
+    "headline_id": 357,
+    "text": "The Hiroshima and Nagasaki atomic bombings in 1945 led to Japan’s surrender and the end of WWII."
+  },
+  {
+    "headline_id": 358,
+    "text": "The Ethiopian famine of the 1980s sparked global humanitarian relief efforts."
+  },
+  {
+    "headline_id": 359,
+    "text": "The first case of HIV/AIDS was reported in 1981, leading to a worldwide public health response."
+  },
+  {
+    "headline_id": 360,
+    "text": "The Nobel Peace Prize was first awarded in 1901 to promote peace and humanitarian efforts worldwide."
+  },
+  {
+    "headline_id": 361,
+    "text": "The Geneva Conventions established international laws for humanitarian treatment during war."
+  },
+  {
+    "headline_id": 362,
+    "text": "The World Health Organization was founded in 1948 to coordinate global health initiatives."
+  },
+  {
+    "headline_id": 363,
+    "text": "The 1967 Outer Space Treaty prohibited nations from placing nuclear weapons in orbit."
+  },
+  {
+    "headline_id": 364,
+    "text": "The 1995 Dayton Agreement ended the Bosnian War and established peace in the Balkans."
+  },
+  {
+    "headline_id": 365,
+    "text": "The Camp David Accords of 1978 led to a peace treaty between Egypt and Israel."
+  },
+  {
+    "headline_id": 366,
+    "text": "The Kyoto Protocol of 1997 was the first international treaty to mandate greenhouse-gas reductions."
+  },
+  {
+    "headline_id": 367,
+    "text": "The 2015 Iran nuclear deal aimed to limit Iran’s nuclear program in exchange for lifted sanctions."
+  },
+  {
+    "headline_id": 368,
+    "text": "The United Nations launched the Sustainable Development Goals in 2015 to address global inequality and climate change."
+  },
+  {
+    "headline_id": 369,
+    "text": "The International Criminal Court was established in 2002 to prosecute crimes against humanity."
+  },
+  {
+    "headline_id": 370,
+    "text": "The discovery of penicillin by Alexander Fleming in 1928 revolutionized modern medicine."
+  },
+  {
+    "headline_id": 371,
+    "text": "The first human heart transplant was performed in 1967 by Dr. Christiaan Barnard in South Africa."
+  },
+  {
+    "headline_id": 372,
+    "text": "The invention of the World Wide Web by Tim Berners-Lee in 1989 transformed global communication."
+  },
+  {
+    "headline_id": 373,
+    "text": "The Large Hadron Collider discovered the Higgs boson particle in 2012, confirming a key physics theory."
+  },
+  {
+    "headline_id": 374,
+    "text": "The first human spaceflight was achieved by Yuri Gagarin in 1961 aboard Vostok 1."
+  },
+  {
+    "headline_id": 375,
+    "text": "The International Space Station became operational in 2000 as a symbol of international scientific cooperation."
+  },
+  {
+    "headline_id": 376,
+    "text": "The Human Genome Project, completed in 2003, mapped nearly all of human DNA."
+  },
+  {
+    "headline_id": 377,
+    "text": "Renewable-energy breakthroughs have made solar and wind power the fastest-growing global energy sources."
+  },
+  {
+    "headline_id": 378,
+    "text": "The first artificial satellite, Sputnik 1, was launched by the Soviet Union in 1957, starting the Space Age."
+  },
+  {
+    "headline_id": 379,
+    "text": "The COVID-19 vaccines developed in 2020 marked the fastest vaccine rollout in human history."
+  },
+  {
+    "headline_id": 380,
+    "text": "The Paris Climate Agreement of 2015 united nearly every nation to combat global warming collectively."
+  },
+  {
+    "headline_id": 381,
+    "text": "The International Space Station continues to serve as a multinational laboratory for space research."
+  },
+  {
+    "headline_id": 382,
+    "text": "The European Union expanded to include 27 member states, strengthening regional economic integration."
+  },
+  {
+    "headline_id": 383,
+    "text": "Global collaboration during the COVID-19 pandemic accelerated vaccine development using mRNA technology."
+  },
+  {
+    "headline_id": 384,
+    "text": "The World Economic Forum brings together leaders annually to discuss global issues like inequality and AI ethics."
+  },
+  {
+    "headline_id": 385,
+    "text": "The Artemis Program represents a new era of international cooperation in returning humans to the Moon."
+  },
+  {
+    "headline_id": 386,
+    "text": "5G networks are transforming global connectivity, enabling smart cities and autonomous systems."
+  },
+  {
+    "headline_id": 387,
+    "text": "The United Nations’ Global Compact encourages businesses worldwide to adopt sustainable practices."
+  },
+  {
+    "headline_id": 388,
+    "text": "Blockchain technology is being used for secure voting systems, supply-chain transparency, and finance."
+  },
+  {
+    "headline_id": 389,
+    "text": "Quantum computing advancements are paving the way for solving complex global optimization problems."
+  },
+  {
+    "headline_id": 390,
+    "text": "Artificial intelligence is being integrated into global healthcare systems for faster diagnostics and prediction."
+  },
+  {
+    "headline_id": 391,
+    "text": "The James Webb Space Telescope launched in 2021 to explore the universe’s earliest galaxies."
+  },
+  {
+    "headline_id": 392,
+    "text": "The Belt and Road Initiative connects Asia, Europe, and Africa through infrastructure investment."
+  },
+  {
+    "headline_id": 393,
+    "text": "International data-sharing agreements are improving global cybersecurity and digital governance."
+  },
+  {
+    "headline_id": 394,
+    "text": "Reusable rocket technology, pioneered by private companies, has made space launches more affordable."
+  },
+  {
+    "headline_id": 395,
+    "text": "Global e-commerce growth has reshaped supply chains and enabled small businesses to reach international markets."
+  },
+  {
+    "headline_id": 396,
+    "text": "The G20 summit brings together major economies to coordinate policies on trade, finance, and climate action."
+  },
+  {
+    "headline_id": 397,
+    "text": "The International Solar Alliance promotes renewable energy adoption in sun-rich developing countries."
+  },
+  {
+    "headline_id": 398,
+    "text": "Digital currencies and central-bank crypto projects are redefining the future of global finance."
+  },
+  {
+    "headline_id": 399,
+    "text": "Global tech companies are collaborating on ethical AI frameworks to ensure transparency and fairness."
+  },
+  {
+    "headline_id": 400,
+    "text": "UNESCO was founded in 1945 to promote education, science, and cultural collaboration worldwide."
+  },
+  {
+    "headline_id": 401,
+    "text": "The Universal Declaration of Human Rights was adopted by the United Nations in 1948."
+  },
+  {
+    "headline_id": 402,
+    "text": "Malala Yousafzai became the youngest Nobel Peace Prize laureate for advocating girls’ education."
+  },
+  {
+    "headline_id": 403,
+    "text": "The #MeToo movement sparked global awareness about sexual harassment and gender equality."
+  },
+  {
+    "headline_id": 404,
+    "text": "Nelson Mandela’s presidency marked the end of institutionalized racial segregation in South Africa."
+  },
+  {
+    "headline_id": 405,
+    "text": "The World Wide Web opened access to knowledge and education for billions of people worldwide."
+  },
+  {
+    "headline_id": 406,
+    "text": "The Global Partnership for Education works to strengthen schooling systems in developing countries."
+  },
+  {
+    "headline_id": 407,
+    "text": "Social media has transformed activism, allowing movements like Black Lives Matter to reach global audiences."
+  },
+  {
+    "headline_id": 408,
+    "text": "Many countries have made progress toward gender equality in education over the past two decades."
+  },
+  {
+    "headline_id": 409,
+    "text": "UNESCO’s World Heritage List protects sites of cultural and natural significance around the globe."
+  },
+  {
+    "headline_id": 410,
+    "text": "The global literacy rate has risen to over 87%, a historic high driven by international education efforts."
+  },
+  {
+    "headline_id": 411,
+    "text": "The Paralympic Games celebrate athletic excellence among people with disabilities worldwide."
+  },
+  {
+    "headline_id": 412,
+    "text": "Microfinance initiatives have empowered millions of women entrepreneurs in developing countries."
+  },
+  {
+    "headline_id": 413,
+    "text": "The rise of online learning platforms has made higher education accessible to global audiences."
+  },
+  {
+    "headline_id": 414,
+    "text": "Many nations have legalized same-sex marriage, reflecting growing global support for LGBTQ+ rights."
+  },
+  {
+    "headline_id": 415,
+    "text": "The cultural diversity celebrated by global film festivals fosters understanding across nations."
+  },
+  {
+    "headline_id": 416,
+    "text": "The Sustainable Development Goal 4 aims to ensure inclusive and equitable quality education for all."
+  },
+  {
+    "headline_id": 417,
+    "text": "Global vaccination programs have drastically reduced child mortality rates in the past 50 years."
+  },
+  {
+    "headline_id": 418,
+    "text": "Indigenous movements worldwide are gaining recognition for protecting languages, land, and culture."
+  },
+  {
+    "headline_id": 419,
+    "text": "The internet revolution has connected remote communities to education, healthcare, and global dialogue."
+  },
+  {
+    "headline_id": 420,
+    "text": "The Nobel Prize, established in 1901, honors outstanding contributions to science, literature, and peace."
+  },
+  {
+    "headline_id": 421,
+    "text": "Marie Curie became the first person to win two Nobel Prizes for her discoveries in physics and chemistry."
+  },
+  {
+    "headline_id": 422,
+    "text": "UNESCO celebrates World Heritage Day each year to promote preservation of cultural and natural sites."
+  },
+  {
+    "headline_id": 423,
+    "text": "Albert Einstein’s theory of relativity revolutionized modern physics and our understanding of gravity."
+  },
+  {
+    "headline_id": 424,
+    "text": "Global streaming platforms have made world cinema and documentaries accessible across languages and borders."
+  },
+  {
+    "headline_id": 425,
+    "text": "The discovery of DNA’s double-helix structure by Watson and Crick transformed biology and medicine."
+  },
+  {
+    "headline_id": 426,
+    "text": "The Grammy Awards recognize artistic excellence in the international music industry each year."
+  },
+  {
+    "headline_id": 427,
+    "text": "The discovery of gravitational waves in 2015 confirmed a century-old prediction of Einstein’s theory."
+  },
+  {
+    "headline_id": 428,
+    "text": "Cultural diplomacy programs promote mutual understanding through music, language, and exchange initiatives."
+  },
+  {
+    "headline_id": 429,
+    "text": "The Nobel Prize in Literature honors authors whose works profoundly impact global thought and culture."
+  },
+  {
+    "headline_id": 430,
+    "text": "Frida Kahlo’s art continues to inspire movements for identity, feminism, and cultural pride worldwide."
+  },
+  {
+    "headline_id": 431,
+    "text": "The 2019 Nobel Prize in Chemistry was awarded for developing lithium-ion batteries that power modern technology."
+  },
+  {
+    "headline_id": 432,
+    "text": "International film festivals like Cannes and Venice highlight diverse voices and global storytelling traditions."
+  },
+  {
+    "headline_id": 433,
+    "text": "The discovery of CRISPR gene-editing technology earned the 2020 Nobel Prize in Chemistry."
+  },
+  {
+    "headline_id": 434,
+    "text": "Digital art and NFTs have redefined ownership and creativity in the global art economy."
+  },
+  {
+    "headline_id": 435,
+    "text": "Malala Yousafzai’s memoir inspired a generation to advocate for universal access to education."
+  },
+  {
+    "headline_id": 436,
+    "text": "The 2021 Nobel Prize in Physics recognized work on climate modeling and complex physical systems."
+  },
+  {
+    "headline_id": 437,
+    "text": "Social media platforms have amplified global awareness of humanitarian crises and cultural events."
+  },
+  {
+    "headline_id": 438,
+    "text": "The Nobel Peace Prize has recognized efforts ranging from nuclear disarmament to education and equality."
+  },
+  {
+    "headline_id": 439,
+    "text": "Scientific collaboration across borders, such as CERN, demonstrates how shared knowledge advances humanity."
+  },
+  {
+    "headline_id": 440,
+    "text": "Scientists captured the first-ever image of a black hole in 2019 using the Event Horizon Telescope."
+  },
+  {
+    "headline_id": 441,
+    "text": "CRISPR-Cas9 gene editing allows precise modification of DNA sequences to treat genetic disorders."
+  },
+  {
+    "headline_id": 442,
+    "text": "Quantum teleportation has been demonstrated in laboratories, transferring information between particles instantly."
+  },
+  {
+    "headline_id": 443,
+    "text": "Researchers created synthetic embryos using stem cells without sperm or eggs, advancing developmental biology."
+  },
+  {
+    "headline_id": 444,
+    "text": "The discovery of exoplanets in the habitable zone expanded the search for life beyond Earth."
+  },
+  {
+    "headline_id": 445,
+    "text": "AI-driven protein folding predictions by DeepMind’s AlphaFold revolutionized molecular biology."
+  },
+  {
+    "headline_id": 446,
+    "text": "Gravitational wave astronomy opened a new window to study cosmic collisions and black hole mergers."
+  },
+  {
+    "headline_id": 447,
+    "text": "Brain-computer interfaces now allow paralyzed individuals to control devices with their thoughts."
+  },
+  {
+    "headline_id": 448,
+    "text": "Scientists developed quantum computers that perform calculations millions of times faster than classical ones."
+  },
+  {
+    "headline_id": 449,
+    "text": "Researchers successfully grew human organs in lab environments for future transplantation."
+  },
+  {
+    "headline_id": 450,
+    "text": "AI models are accelerating drug discovery by predicting effective molecular combinations."
+  },
+  {
+    "headline_id": 451,
+    "text": "The discovery of gravitational lensing confirmed Einstein’s theory of general relativity at cosmic scales."
+  },
+  {
+    "headline_id": 452,
+    "text": "Nanorobots are being developed to deliver medicine directly to cancer cells within the human body."
+  },
+  {
+    "headline_id": 453,
+    "text": "Fusion energy research achieved record-breaking plasma temperatures approaching those of the Sun."
+  },
+  {
+    "headline_id": 454,
+    "text": "The discovery of RNA interference has led to new treatments for genetic and viral diseases."
+  },
+  {
+    "headline_id": 455,
+    "text": "Researchers developed self-healing materials that can repair structural damage autonomously."
+  },
+  {
+    "headline_id": 456,
+    "text": "3D bioprinting has enabled scientists to create functional tissues, paving the way for organ regeneration."
+  },
+  {
+    "headline_id": 457,
+    "text": "The detection of neutrino particles from space provides insights into cosmic rays and supernovae."
+  },
+  {
+    "headline_id": 458,
+    "text": "Advancements in gene therapy are restoring vision and treating rare inherited disorders."
+  },
+  {
+    "headline_id": 459,
+    "text": "Researchers created time crystals, a new phase of matter that repeats in time rather than space."
+  },
+  {
+    "headline_id": 460,
+    "text": "Artificial intelligence is no longer the future; it’s the force reshaping every aspect of human existence."
+  },
+  {
+    "headline_id": 461,
+    "text": "Humanity’s greatest challenge is not creating technology—it’s learning to control it responsibly."
+  },
+  {
+    "headline_id": 462,
+    "text": "Data is the new oil, and those who harness it will define the next century of progress."
+  },
+  {
+    "headline_id": 463,
+    "text": "The line between biology and technology is blurring as humans begin to redesign themselves."
+  },
+  {
+    "headline_id": 464,
+    "text": "Quantum computing will redefine the limits of what’s possible in science, security, and discovery."
+  },
+  {
+    "headline_id": 465,
+    "text": "The climate crisis is not a prediction—it’s a present reality demanding global accountability."
+  },
+  {
+    "headline_id": 466,
+    "text": "Ethical AI is not an option but a necessity if humanity wants to coexist with intelligent machines."
+  },
+  {
+    "headline_id": 467,
+    "text": "Space is no longer humanity’s frontier—it’s becoming its next home."
+  },
+  {
+    "headline_id": 468,
+    "text": "Genetic engineering gives humanity the power to cure disease—or to rewrite evolution itself."
+  },
+  {
+    "headline_id": 469,
+    "text": "The pursuit of artificial consciousness may redefine what it means to be alive."
+  },
+  {
+    "headline_id": 470,
+    "text": "Privacy is vanishing faster than technology can promise to protect it."
+  },
+  {
+    "headline_id": 471,
+    "text": "Every click, every word, and every image feeds the digital systems learning to predict our behavior."
+  },
+  {
+    "headline_id": 472,
+    "text": "The next great revolution will not be industrial or digital—it will be biological."
+  },
+  {
+    "headline_id": 473,
+    "text": "Power in the 21st century belongs to those who control information, not territory."
+  },
+  {
+    "headline_id": 474,
+    "text": "Machines are learning faster than humans can understand how they think."
+  },
+  {
+    "headline_id": 475,
+    "text": "Innovation without ethics can be as destructive as ignorance without progress."
+  },
+  {
+    "headline_id": 476,
+    "text": "Humanity stands at the crossroads between evolution and extinction, guided by its own inventions."
+  },
+  {
+    "headline_id": 477,
+    "text": "The race to build artificial general intelligence is also a race to understand human intelligence itself."
+  },
+  {
+    "headline_id": 478,
+    "text": "Knowledge is multiplying faster than our wisdom to use it."
+  },
+  {
+    "headline_id": 479,
+    "text": "Technology is rewriting the story of civilization one algorithm at a time."
+  },
+  {
+    "headline_id": 480,
+    "text": "Progress has never come without a price, and the modern world keeps raising the cost."
+  },
+  {
+    "headline_id": 481,
+    "text": "In the silence between machines and minds, humanity is learning to listen again."
+  },
+  {
+    "headline_id": 482,
+    "text": "We’ve connected the world, but somehow drifted farther apart."
+  },
+  {
+    "headline_id": 483,
+    "text": "Every generation inherits the tools to build or destroy the world it dreams of."
+  },
+  {
+    "headline_id": 484,
+    "text": "The internet remembers everything, except how to forgive."
+  },
+  {
+    "headline_id": 485,
+    "text": "Innovation shines brightest when guided by empathy, not ambition."
+  },
+  {
+    "headline_id": 486,
+    "text": "In a world full of data, truth has become the hardest thing to measure."
+  },
+  {
+    "headline_id": 487,
+    "text": "We’re mapping galaxies millions of light-years away, yet still searching for peace at home."
+  },
+  {
+    "headline_id": 488,
+    "text": "The future doesn’t arrive in a single moment—it unfolds in choices we make every day."
+  },
+  {
+    "headline_id": 489,
+    "text": "We built machines to understand language and forgot how to talk to each other."
+  },
+  {
+    "headline_id": 490,
+    "text": "Every new discovery raises the question of whether we’re ready to use it wisely."
+  },
+  {
+    "headline_id": 491,
+    "text": "Somewhere between science and soul lies the part of humanity that algorithms can’t touch."
+  },
+  {
+    "headline_id": 492,
+    "text": "The loudest voices in the world are often the least informed."
+  },
+  {
+    "headline_id": 493,
+    "text": "Curiosity built civilizations; complacency will undo them."
+  },
+  {
+    "headline_id": 494,
+    "text": "Technology moves fast, but ethics always walks."
+  },
+  {
+    "headline_id": 495,
+    "text": "We’ve decoded the genome, split the atom, and still struggle to understand ourselves."
+  },
+  {
+    "headline_id": 496,
+    "text": "The greatest discoveries are often found in the questions no one dares to ask."
+  },
+  {
+    "headline_id": 497,
+    "text": "Artificial intelligence mirrors our intelligence—and our flaws."
+  },
+  {
+    "headline_id": 498,
+    "text": "Hope has always been humanity’s most renewable resource."
+  },
+  {
+    "headline_id": 499,
+    "text": "The next big leap for humanity might not be into space, but into self-awareness."
+  },
+  {
+    "headline_id": 500,
+    "text": "If machines ever dream, what will they dream of—data or desire?"
+  },
+  {
+    "headline_id": 501,
+    "text": "The human mind is the most powerful universe we’ve yet to explore."
+  },
+  {
+    "headline_id": 502,
+    "text": "We built the internet to connect the world, but it also connected every fear and doubt."
+  },
+  {
+    "headline_id": 503,
+    "text": "Time feels slower when we watch it through screens and faster when we live it fully."
+  },
+  {
+    "headline_id": 504,
+    "text": "The boundary between imagination and invention is thinner than ever before."
+  },
+  {
+    "headline_id": 505,
+    "text": "If truth could speak, it would whisper differently to everyone listening."
+  },
+  {
+    "headline_id": 506,
+    "text": "Every line of code written today becomes a fragment of tomorrow’s consciousness."
+  },
+  {
+    "headline_id": 507,
+    "text": "The stars remind us that everything beautiful is also impossibly far away."
+  },
+  {
+    "headline_id": 508,
+    "text": "Perhaps the universe is not expanding—perhaps our understanding is."
+  },
+  {
+    "headline_id": 509,
+    "text": "Artificial intelligence doesn’t threaten humanity; it reflects how fragile humanity already is."
+  },
+  {
+    "headline_id": 510,
+    "text": "We measure progress by speed, yet wisdom moves at the pace of silence."
+  },
+  {
+    "headline_id": 511,
+    "text": "One day, historians might study algorithms the way we study ancient philosophy."
+  },
+  {
+    "headline_id": 512,
+    "text": "If consciousness could be coded, would empathy be a function or a flaw?"
+  },
+  {
+    "headline_id": 513,
+    "text": "Reality bends easily in an age where truth can be edited like a photo."
+  },
+  {
+    "headline_id": 514,
+    "text": "We are not the center of the universe, but perhaps we are its most curious mistake."
+  },
+  {
+    "headline_id": 515,
+    "text": "Dreams are how the brain rehearses futures it may never live to see."
+  },
+  {
+    "headline_id": 516,
+    "text": "The future will belong to those who can merge logic with empathy."
+  },
+  {
+    "headline_id": 517,
+    "text": "If silence had a sound, it would be the universe before the first thought."
+  },
+  {
+    "headline_id": 518,
+    "text": "Every technological revolution begins as a philosophical one."
+  },
+  {
+    "headline_id": 519,
+    "text": "Perhaps intelligence is not what makes us human—our ability to wonder is."
+  },
+  {
+    "headline_id": 520,
+    "text": "Earth’s core is as hot as the surface of the Sun, reaching temperatures around 5,500°C."
+  },
+  {
+    "headline_id": 521,
+    "text": "Mount Everest grows approximately 4 millimeters taller each year due to tectonic activity."
+  },
+  {
+    "headline_id": 522,
+    "text": "Sharks have existed for more than 400 million years, predating the dinosaurs."
+  },
+  {
+    "headline_id": 523,
+    "text": "Antarctica is the only continent without any native species of ants."
+  },
+  {
+    "headline_id": 524,
+    "text": "The Amazon River discharges more water than the next seven largest rivers combined."
+  },
+  {
+    "headline_id": 525,
+    "text": "Lightning strikes about 8 million times on Earth every single day."
+  },
+  {
+    "headline_id": 526,
+    "text": "The human body contains enough carbon to fill about 9,000 pencils."
+  },
+  {
+    "headline_id": 527,
+    "text": "The Pacific Ocean covers more than one-third of Earth’s surface."
+  },
+  {
+    "headline_id": 528,
+    "text": "The Eiffel Tower can expand by up to 15 centimeters in summer due to metal expansion."
+  },
+  {
+    "headline_id": 529,
+    "text": "The speed of sound is faster in water than in air, traveling about 1,500 meters per second underwater."
+  },
+  {
+    "headline_id": 530,
+    "text": "Octopuses have three hearts and blue blood, which helps them survive in low-oxygen environments."
+  },
+  {
+    "headline_id": 531,
+    "text": "Honey never spoils because of its low water content and natural acidity."
+  },
+  {
+    "headline_id": 532,
+    "text": "The Great Wall of China stretches over 21,000 kilometers across northern China."
+  },
+  {
+    "headline_id": 533,
+    "text": "Venus rotates backward compared to most planets, taking 243 Earth days for one rotation."
+  },
+  {
+    "headline_id": 534,
+    "text": "The Mariana Trench is the deepest known point in Earth’s oceans, reaching nearly 11,000 meters."
+  },
+  {
+    "headline_id": 535,
+    "text": "Cheetahs can accelerate from 0 to 100 kilometers per hour in just three seconds."
+  },
+  {
+    "headline_id": 536,
+    "text": "A single teaspoon of soil can contain more living organisms than there are people on Earth."
+  },
+  {
+    "headline_id": 537,
+    "text": "Neutron stars spin up to 700 times per second, producing beams of radiation known as pulsars."
+  },
+  {
+    "headline_id": 538,
+    "text": "Glass is actually a supercooled liquid that flows extremely slowly over centuries."
+  },
+  {
+    "headline_id": 539,
+    "text": "Giraffes have the same number of neck vertebrae as humans—just seven, but each is much longer."
+  },
+  {
+    "headline_id": 540,
+    "text": "Saturn has more than 140 moons, with Titan being larger than the planet Mercury."
+  },
+  {
+    "headline_id": 541,
+    "text": "The Sahara Desert is expanding southward at an estimated rate of 10 kilometers per year."
+  },
+  {
+    "headline_id": 542,
+    "text": "Whales communicate through low-frequency sounds that can travel hundreds of kilometers underwater."
+  },
+  {
+    "headline_id": 543,
+    "text": "The human brain uses about 20% of the body’s total oxygen supply."
+  },
+  {
+    "headline_id": 544,
+    "text": "Diamonds form deep within Earth’s mantle under pressures over 700,000 pounds per square inch."
+  },
+  {
+    "headline_id": 545,
+    "text": "The fastest spinning object ever created by humans rotated at 60 billion revolutions per minute in a lab."
+  },
+  {
+    "headline_id": 546,
+    "text": "An adult human body has 206 bones, but newborns have around 300 that later fuse together."
+  },
+  {
+    "headline_id": 547,
+    "text": "Mars appears red because its surface is covered in iron oxide, commonly known as rust."
+  },
+  {
+    "headline_id": 548,
+    "text": "The world’s largest living organism is a fungus in Oregon covering over 2,300 acres."
+  },
+  {
+    "headline_id": 549,
+    "text": "A day on Jupiter lasts less than 10 hours, making it the fastest rotating planet in the solar system."
+  },
+  {
+    "headline_id": 550,
+    "text": "The deepest known cave on Earth, Veryovkina Cave, reaches a depth of over 2,200 meters in Georgia."
+  },
+  {
+    "headline_id": 551,
+    "text": "Every minute, about 1.8 million plastic bottles are purchased worldwide."
+  },
+  {
+    "headline_id": 552,
+    "text": "Dolphins sleep with one half of their brain at a time to remain alert for predators."
+  },
+  {
+    "headline_id": 553,
+    "text": "Human fingerprints form before birth and remain unchanged throughout life."
+  },
+  {
+    "headline_id": 554,
+    "text": "The Dead Sea is so salty that people can float effortlessly on its surface."
+  },
+  {
+    "headline_id": 555,
+    "text": "Lightning is hotter than the surface of the Sun, reaching up to 30,000°C."
+  },
+  {
+    "headline_id": 556,
+    "text": "Koalas sleep for up to 20 hours a day due to their low-energy eucalyptus diet."
+  },
+  {
+    "headline_id": 557,
+    "text": "The Great Barrier Reef consists of more than 2,900 individual reefs and 900 islands."
+  },
+  {
+    "headline_id": 558,
+    "text": "The oldest known living tree, Methuselah, is over 4,800 years old and located in California."
+  },
+  {
+    "headline_id": 559,
+    "text": "Volcanic lightning occurs when ash particles collide and generate static electricity during eruptions."
+  },
+  {
+    "headline_id": 560,
+    "text": "Nuclear energy produces far less carbon emissions than coal or oil-based power generation."
+  },
+  {
+    "headline_id": 561,
+    "text": "Climate change is primarily driven by human activity, not natural planetary cycles."
+  },
+  {
+    "headline_id": 562,
+    "text": "Vaccines have prevented more deaths in the past century than any other medical intervention."
+  },
+  {
+    "headline_id": 563,
+    "text": "Fossil fuels still account for over 80% of the world’s total energy consumption."
+  },
+  {
+    "headline_id": 564,
+    "text": "Artificial intelligence can already outperform humans in image recognition and data analysis tasks."
+  },
+  {
+    "headline_id": 565,
+    "text": "Deforestation in the Amazon has accelerated again despite international conservation agreements."
+  },
+  {
+    "headline_id": 566,
+    "text": "Space exploration has contributed more to technological innovation than most military programs."
+  },
+  {
+    "headline_id": 567,
+    "text": "Human-induced plastic pollution has been found in every ocean, even the Mariana Trench."
+  },
+  {
+    "headline_id": 568,
+    "text": "Renewable energy sources like wind and solar are now cheaper than fossil fuels in most countries."
+  },
+  {
+    "headline_id": 569,
+    "text": "Social media algorithms can influence elections by shaping what information users see."
+  },
+  {
+    "headline_id": 570,
+    "text": "The global wealth gap continues to widen, with 1% of people owning nearly half of all wealth."
+  },
+  {
+    "headline_id": 571,
+    "text": "Automation is projected to replace up to 40% of existing jobs within the next two decades."
+  },
+  {
+    "headline_id": 572,
+    "text": "China emits more carbon dioxide annually than the United States and the European Union combined."
+  },
+  {
+    "headline_id": 573,
+    "text": "More people die each year from air pollution than from car accidents or war combined."
+  },
+  {
+    "headline_id": 574,
+    "text": "Cryptocurrencies consume massive amounts of electricity, rivaling entire nations’ energy usage."
+  },
+  {
+    "headline_id": 575,
+    "text": "Genetic modification in crops has increased food yields but remains controversial in global policy debates."
+  },
+  {
+    "headline_id": 576,
+    "text": "The global population is expected to surpass 10 billion by 2100, straining food and water resources."
+  },
+  {
+    "headline_id": 577,
+    "text": "Human activities are causing the sixth mass extinction, with species disappearing at record rates."
+  },
+  {
+    "headline_id": 578,
+    "text": "Facial recognition technology raises serious privacy concerns despite its widespread adoption."
+  },
+  {
+    "headline_id": 579,
+    "text": "Nuclear fusion could become humanity’s most powerful clean energy source if technical barriers are overcome."
+  },
+  {
+    "headline_id": 580,
+    "text": "Electric vehicles reduce tailpipe emissions but their battery production remains environmentally intensive."
+  },
+  {
+    "headline_id": 581,
+    "text": "Global freshwater supplies are shrinking due to overuse, pollution, and climate change."
+  },
+  {
+    "headline_id": 582,
+    "text": "Space tourism is advancing rapidly, but it contributes to carbon emissions in the upper atmosphere."
+  },
+  {
+    "headline_id": 583,
+    "text": "Artificial intelligence systems inherit the biases present in their training data."
+  },
+  {
+    "headline_id": 584,
+    "text": "Ocean acidification caused by rising CO₂ levels is threatening coral reefs worldwide."
+  },
+  {
+    "headline_id": 585,
+    "text": "Fast fashion is one of the largest contributors to textile waste and water pollution globally."
+  },
+  {
+    "headline_id": 586,
+    "text": "Global food waste accounts for nearly one-third of all food produced annually."
+  },
+  {
+    "headline_id": 587,
+    "text": "The majority of global internet traffic is generated by automated bots, not humans."
+  },
+  {
+    "headline_id": 588,
+    "text": "Biometric surveillance technologies are expanding faster than global privacy laws can regulate them."
+  },
+  {
+    "headline_id": 589,
+    "text": "Renewable energy storage remains a key challenge despite advances in battery technology."
+  },
+  {
+    "headline_id": 590,
+    "text": "Global inequality widened significantly during the COVID-19 pandemic."
+  },
+  {
+    "headline_id": 591,
+    "text": "Microplastics have been detected in human blood and even in newborn placentas."
+  },
+  {
+    "headline_id": 592,
+    "text": "Deep-sea mining could damage fragile ecosystems before they are fully understood."
+  },
+  {
+    "headline_id": 593,
+    "text": "The rise of automation in agriculture is reshaping rural employment worldwide."
+  },
+  {
+    "headline_id": 594,
+    "text": "Cyber warfare has become a central part of modern geopolitical conflicts."
+  },
+  {
+    "headline_id": 595,
+    "text": "Overfishing has depleted more than 30% of the world’s commercial fish stocks."
+  },
+  {
+    "headline_id": 596,
+    "text": "Cryptocurrency mining has raised serious concerns about its environmental footprint."
+  },
+  {
+    "headline_id": 597,
+    "text": "Urban heat islands make cities several degrees hotter than surrounding rural areas."
+  },
+  {
+    "headline_id": 598,
+    "text": "Quantum encryption could soon render traditional cybersecurity methods obsolete."
+  },
+  {
+    "headline_id": 599,
+    "text": "Humanitarian crises are increasingly linked to climate-related disasters and forced migration."
+  }
+]

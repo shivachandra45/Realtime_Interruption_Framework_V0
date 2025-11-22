@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environment
+env/
+venv/
+*.egg-info/
+
+# OS files
+.DS_Store
+
+# Ignore PyCharm/IDE settings
+.idea/
+.vscode/
